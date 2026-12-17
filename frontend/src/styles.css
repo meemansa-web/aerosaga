@@ -355,3 +355,159 @@ footer {
     display: none;
   }
 }
+
+/* Mission Control & Real-time Integration Styles */
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #0284c7;
+  color: #fff;
+  border-color: #0369a1;
+}
+.btn-primary:hover:not(:disabled) {
+  background: #0369a1;
+}
+
+.btn-success {
+  background: #059669;
+  color: #fff;
+  border-color: #047857;
+}
+.btn-success:hover:not(:disabled) {
+  background: #047857;
+}
+
+.btn-danger {
+  background: #dc2626;
+  color: #fff;
+  border-color: #b91c1c;
+}
+.btn-danger:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.btn-secondary {
+  background: #1e293b;
+  color: #cbd5e1;
+  border-color: #334155;
+}
+.btn-secondary:hover:not(:disabled) {
+  background: #334155;
+}
+
+.workflow-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 16px;
+}
+
+.mission-details-card {
+  margin: 12px 16px;
+  padding: 14px;
+  background: #091728;
+  border: 1px solid #1c324c;
+  border-radius: 10px;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.mission-grid-item span {
+  display: block;
+  font-size: 11px;
+  color: #7997b8;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+}
+
+.mission-grid-item strong {
+  font-size: 13px;
+  color: #e2e8f0;
+  word-break: break-all;
+}
+
+.mission-progress-box {
+  margin: 12px 16px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.progress-bar-container {
+  height: 8px;
+  background: #1e293b;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #34d399);
+  transition: width 0.4s ease;
+}
+
+.action-msg {
+  margin: 12px 16px 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.action-msg.success {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid #059669;
+  color: #6ee7b7;
+}
+.action-msg.error {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #dc2626;
+  color: #fca5a5;
+}
+
+.ws-badge {
+  font-size: 10px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.ws-connected {
+  background: #064e3b;
+  color: #34d399;
+  border: 1px solid #059669;
+}
+.ws-connecting {
+  background: #713f12;
+  color: #fde047;
+  border: 1px solid #ca8a04;
+}
+.ws-disconnected {
+  background: #7f1d1d;
+  color: #f87171;
+  border: 1px solid #dc2626;
+}
